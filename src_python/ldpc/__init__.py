@@ -1,6 +1,9 @@
 import importlib.metadata
+import os
 
 __version__ = importlib.metadata.version("ldpc")
+
+print(f"[ldpc] Using LOCAL compiled version {__version__} from {os.path.dirname(__file__)}")
 
 from ldpc.bp_decoder import BpDecoder
 from ldpc.bposd_decoder import BpOsdDecoder
